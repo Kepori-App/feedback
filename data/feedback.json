@@ -4,6 +4,20 @@
   "supportEmail": "jinwandalaohu940@gmail.com",
   "feedback": [
     {
+      "id": "F-240",
+      "category": "bug",
+      "title": "X 介绍出现异常",
+      "description": "",
+      "nickname": "一位 Kepori 用户",
+      "createdAt": "2026-11-29T01:00:12.000Z",
+      "status": "待评估",
+      "validity": "待确认",
+      "duplicateOf": null,
+      "reply": "",
+      "attachments": [],
+      "attachmentsPending": 0
+    },
+    {
       "id": "F-239",
       "category": "bug",
       "title": "通过分享将 Safari 浏览器中打开的常规信息网页（维基百科）收藏进入软件，出现解析错误，只保留了一张图片",
