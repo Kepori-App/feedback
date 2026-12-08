@@ -4,6 +4,20 @@
   "supportEmail": "jinwandalaohu940@gmail.com",
   "feedback": [
     {
+      "id": "F-243",
+      "category": "suggestion",
+      "title": "webdav只支持https，普通家庭内网nas的http是否可以支持一下。",
+      "description": "",
+      "nickname": "momo",
+      "createdAt": "2026-12-08T04:03:01.000Z",
+      "status": "待评估",
+      "validity": "待确认",
+      "duplicateOf": null,
+      "reply": "",
+      "attachments": [],
+      "attachmentsPending": 0
+    },
+    {
       "id": "F-242",
       "category": "other",
       "title": "今天更新新版后 快捷指令失效 提示需要链接地址。手动也无法复制。",
